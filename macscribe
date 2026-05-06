@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Launch MacScribe CLI
+
+exec uv run python -m macscribe "$@"

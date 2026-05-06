@@ -1,0 +1,82 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyo
+build/
+dist/
+wheels/
+*.egg-info
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.hypothesis/
+.coverage
+coverage.xml
+*.cover
+htmlcov/
+
+# Virtual environments
+.venv
+venv/
+env/
+ENV/
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+*.swn
+
+# IDE/Editor
+.vscode/
+.idea/
+.fleet/
+.zed/
+*.sublime-*
+*.vim
+
+# AI tools (local settings)
+.aider*
+.cursor*
+.continue/
+
+# Project specific
+logs/
+output/
+samples/
+scratch/
+tmp/
+debug/
+*.log
+*.tmp
+*.bak
+*~
+
+# Audio / Video samples (avoid accidental commits)
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.flac
+*.ogg
+*.opus
+*.aac
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Tool specific
+.uv/
+.claude/
+.playwright-mcp/
+requirements.md

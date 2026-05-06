@@ -1,0 +1,51 @@
+[project]
+name = "macscribe"
+version = "0.1.0"
+description = "MLX Whisper based video transcription tool for Apple Silicon"
+authors = [{name = "Satoru Ishikawa"}]
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.11"
+dependencies = [
+    "mlx-whisper>=0.3.0",
+    "ffmpeg-python>=0.2.0",
+    "click>=8.1.0",
+    "rich>=13.0.0",
+    "pydantic>=2.0.0",
+    "streamlit>=1.28.0",
+    "huggingface-hub>=0.20.0",
+    "numpy>=1.26.0",
+    "sounddevice>=0.4.6",
+    "onnxruntime>=1.17.0",
+    "streamlit-autorefresh>=1.0.1",
+    "toml>=0.10.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "ruff>=0.1.0",
+    "mypy>=1.7.0",
+]
+
+[project.scripts]
+macscribe = "macscribe.__main__:main"
+macscribe-realtime = "macscribe.realtime_cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+
+[tool.uv]
+override-dependencies = [
+    "torch ; sys_platform == 'never'",
+]

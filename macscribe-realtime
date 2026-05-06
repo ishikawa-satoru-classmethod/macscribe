@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Launch MacScribe Realtime CLI
+
+exec uv run macscribe-realtime "$@"

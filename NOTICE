@@ -1,0 +1,16 @@
+MacScribe
+Copyright 2026 Satoru Ishikawa
+
+This product is licensed under the Apache License, Version 2.0
+(the "License"); you may not use this product except in compliance
+with the License. A copy of the License is provided in the LICENSE
+file at the root of this distribution, and is also available at:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+This product depends on third-party software (Python packages,
+machine-learning models, and external command-line tools). Each
+third-party component is distributed under its own license. See the
+"Third-Party Notices" section of README.md (or the localized README
+files such as README.ja.md) for the list of components and where to
+obtain their license texts.

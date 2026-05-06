@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Launch MacScribe Web UI
+
+exec uv run streamlit run src/macscribe/app.py "$@"

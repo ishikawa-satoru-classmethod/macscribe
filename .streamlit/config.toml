@@ -1,0 +1,12 @@
+[server]
+maxUploadSize = 20480  # 20GB in MB
+maxMessageSize = 10240
+
+[client]
+toolbarMode = "minimal"  # Hide deploy button and minimize toolbar
+
+[theme]
+primaryColor = "#FF4B4B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#262730"
